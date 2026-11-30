@@ -5,26 +5,29 @@
 **A Human-Centred Causal and Agentic AI Framework for Healthcare Appointment Attendance**
 
 `Python` · `Jupyter Notebook` · `SQLite` · `Research prototype`  
-**v0.2.0 - Phase 2 of 12 - Synthetic data only**
+**v0.3.0 - Phase 3 of 12 - Synthetic data only**
 
 ## Overview
-CarePath-AI investigates appointment attendance barriers, with predictive risk, causal intervention analysis and coordination under human supervision planned for future public releases. This is a research prototype, not an NHS product.
+CarePath-AI investigates synthetic healthcare appointment attendance, with causal intervention analysis and coordination under human supervision planned for future research. Phases 1 and 2 establish the relational foundation, longitudinal synthetic data, survey and leakage-aware preprocessing.
 
-This release provides a relational SQLite foundation, reusable Python services, fictional demonstration workflows, consent checks and human approval safeguards. Risk scores are illustrative placeholders. Phase 2 adds longitudinal synthetic appointments, structured surveys, exploratory analysis, chronological splits, preprocessing fitted on training data only and isolated synthetic causal ground truth.
+Seven predictive algorithms compared across baseline and survey-enhanced features, temporal tuning, calibration, validation-based selection, held-out evaluation, reusable prediction engine and historical SQLite replay.
 
 ## Release at a glance
+
 | Metric | Result |
 | --- | ---: |
 | Synthetic appointments | 50,000 |
-| Synthetic patients | 12,500 |
-| Survey responses | 40,052 |
-| Eligible ML records | 45,676 |
-| Integrated database tables | 17 |
-| Automated tests passed | 47/47 |
-| Data checks passed | 26/26 |
-| Database checks passed | 10/10 |
+| Fictional patients | 12,500 |
+| Selected model | Survey-enhanced LightGBM |
+| Held-out appointments | 7,322 |
+| ROC-AUC | 0.6857 |
+| Average precision | 0.3384 |
+| Recall | 82.99% |
+| Precision | 24.38% |
+| Accuracy | 47.12% |
+| Regression tests | 69/69 |
 
-Figures are from the original development reports, not real world healthcare performance.
+Results are from original synthetic experiments, not real-world healthcare performance.
 
 ## System architecture
 ![CarePath-AI foundation architecture](documentation/architecture.png)
@@ -43,13 +46,18 @@ python -m pip install -r requirements.txt
 python -m notebook
 ```
 
-Open `notebooks/Phase_02_Data_Engineering.ipynb` and select **Restart Kernel and Run All Cells**. Phase 2 uses its own integrated database; do not point Phase 1 at it. Run independent tests from the project root:
+Run the notebooks in order using **Restart Kernel and Run All Cells**:
+
+1. `notebooks/Phase_02_Data_Engineering.ipynb` - generate synthetic data, splits and the integrated database.
+2. `notebooks/Phase_03_Predictive_AI.ipynb` - train and evaluate predictive models (`RETRAIN=True`) and generate the Phase 3 database.
+
+Phase 1 can run separately. Each notebook runs tests for its own milestone. Generated datasets, databases and model binaries are excluded from Git. Only set `RETRAIN=False` if compatible trusted models and reports already exist locally. Back up local database changes before rerunning. Original reports are retained; regeneration may update them and their hashes. Once all required artefacts exist, run the full suite from the repository root:
 
 ```sh
 python -m unittest discover -s tests -v
 ```
 
-The notebook recreates the synthetic CSVs, integrated SQLite database and preprocessing artefacts locally. These generated files are excluded from Git; a complete executable release archive may be distributed separately. Keep the directory structure intact.
+Never load untrusted joblib files. Keep the directory structure intact.
 
 ## Documentation and reproducibility
 * [Foundation notebook](notebooks/Phase_01_Foundation.ipynb)
@@ -59,6 +67,9 @@ The notebook recreates the synthetic CSVs, integrated SQLite database and prepro
 * [Research methodology](documentation/phase2_methodology.md) · [Data dictionary](documentation/phase2_data_dictionary.md)
 * [Phase 2 tests](reports/phase2/test_results.txt) · [Validation](reports/phase2/validation.json) · [Split summary](reports/phase2/split_summary.csv)
 
+* [Phase 3 notebook](notebooks/Phase_03_Predictive_AI.ipynb) · [Methodology](documentation/phase3_methodology.md) · [Metrics](reports/phase3/metrics.json) · [Tests](reports/phase3/test_results.txt)
+* [Release notes](release_notes/v0.3.0.md)
+
 See the [changelog](CHANGELOG.md) for release history. The numerical results and test reports document the original development experiments. The automated tests and notebooks support reproducibility.
 
 ## Development roadmap
@@ -66,7 +77,7 @@ See the [changelog](CHANGELOG.md) for release history. The numerical results and
 | --- | --- | --- |
 | 1 | System architecture & foundations | Implemented |
 | 2 | Data engineering & patient survey | Implemented |
-| 3 | Predictive ML | Not included |
+| 3 | Predictive ML | Implemented |
 | 4 | Explainable AI | Not included |
 | 5 | Causal AI | Not included |
 | 6 | Automated communication | Not included |
@@ -78,7 +89,7 @@ See the [changelog](CHANGELOG.md) for release history. The numerical results and
 | 12 | Final research package | Not included |
 
 ## Responsible use and limitations
-All records and intervention effects are synthetic. No trained predictive or causal estimator, real messages, bookings or NHS integration. Local SQLite is unencrypted; demo actor IDs are not authentication and direct SQL/file access can bypass controls. Not clinically validated or for actual patient decisions. Windows was not directly tested. Optional graphical survey widget rendering was not verified; the editable form and backend were tested. Notebook cells completed in the original build, with kernel connection/shutdown issues reported. Numerical library versions can affect reproducibility. Never use oracle values as predictors.
+All records and intervention effects are synthetic. The 0.85 ROC-AUC target was not met. The 0.80 recall target was met on synthetic data, with low precision and substantial review workload. Subgroup comparisons do not establish fairness. Risk scores are not causal effects. Never use scores to deny, cancel or deprioritise care. No trained causal estimator, live messaging, booking or NHS integration. Local SQLite is unencrypted; demo actor IDs are not authentication. Windows/macOS were not tested. Never use oracle values as predictors.
 
 ## Citation and contribution transparency
 Please use [CITATION.cff](CITATION.cff) when citing this release. AI assistance was used in software development and documentation. The project remains a research prototype; independent adoption and research novelty have not been established.

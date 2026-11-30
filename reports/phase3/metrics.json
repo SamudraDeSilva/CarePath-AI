@@ -1,0 +1,107 @@
+{
+  "manifest": {
+    "version": "0.3.0",
+    "selection_rule": "maximum validation-selection average precision; tie-break lower Brier",
+    "winner_algorithm": "LightGBM",
+    "winner_mode": "survey",
+    "mode_winners": {
+      "baseline": "CatBoost",
+      "survey": "LightGBM"
+    },
+    "calibration_rows": 3624,
+    "selection_rows": 3754,
+    "validation_gap_rows": 123,
+    "threshold": 0.13545327918505481,
+    "very_high": 0.3362901220262214,
+    "synthetic_only": true,
+    "split_sha256": {
+      "train": "2b84e7541d401af528ed09083328e041f4766aee6279f7527cd08a83905ab546",
+      "validation": "a9bd02c4396e5b806c69f951291d78f5b3105fea8308d5e8eee09f0b0935fce7",
+      "test": "df4c10342ee91d22399bb535e19062a1a5f387ef5dec7169f6f5d67de62e8a52"
+    }
+  },
+  "test": {
+    "n": 7322,
+    "positives": 1411,
+    "prevalence": 0.19270691068014204,
+    "roc_auc": 0.6857089108571378,
+    "pr_auc": 0.3383812840816812,
+    "brier": 0.1445711143772788,
+    "log_loss": 0.45596649797878547,
+    "accuracy": 0.47118273695711554,
+    "precision": 0.24380595461170101,
+    "recall": 0.8299078667611623,
+    "f1": 0.376890891535243,
+    "flagged_rate": 0.6559683146681234,
+    "tn": 2279,
+    "fp": 3632,
+    "fn": 240,
+    "tp": 1171,
+    "threshold": 0.13545327918505481
+  },
+  "uncalibrated_brier": 0.14490284399086437,
+  "bootstrap_95_ci": {
+    "roc_auc": [
+      0.672483581671644,
+      0.7028666369694526
+    ],
+    "pr_auc": [
+      0.3114972630742088,
+      0.3645850483235748
+    ],
+    "recall": [
+      0.8107415660285866,
+      0.8491825248400189
+    ]
+  },
+  "mode_champion_test": {
+    "baseline": {
+      "n": 7322,
+      "positives": 1411,
+      "prevalence": 0.19270691068014204,
+      "roc_auc": 0.6666929643000037,
+      "pr_auc": 0.3188035044210806,
+      "brier": 0.14695462689311292,
+      "log_loss": 0.46341222254108344,
+      "accuracy": 0.4296640262223436,
+      "precision": 0.23479762133128718,
+      "recall": 0.8674698795180723,
+      "f1": 0.3695652173913043,
+      "flagged_rate": 0.7119639442775199,
+      "tn": 1922,
+      "fp": 3989,
+      "fn": 187,
+      "tp": 1224,
+      "threshold": 0.1422575956853454
+    },
+    "survey": {
+      "n": 7322,
+      "positives": 1411,
+      "prevalence": 0.19270691068014204,
+      "roc_auc": 0.6857089108571378,
+      "pr_auc": 0.3383812840816812,
+      "brier": 0.1445711143772788,
+      "log_loss": 0.45596649797878547,
+      "accuracy": 0.47118273695711554,
+      "precision": 0.24380595461170101,
+      "recall": 0.8299078667611623,
+      "f1": 0.376890891535243,
+      "flagged_rate": 0.6559683146681234,
+      "tn": 2279,
+      "fp": 3632,
+      "fn": 240,
+      "tp": 1171,
+      "threshold": 0.13545327918505481
+    }
+  },
+  "targets": {
+    "roc_auc_0.85": false,
+    "recall_0.80": true
+  },
+  "risk_counts": {
+    "high": 4052,
+    "moderate": 2214,
+    "very_high": 751,
+    "low": 305
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "engineering_acceptance": "PASS",
+  "automated_tests": 69,
+  "database": {
+    "integrity_check": "ok",
+    "foreign_key_violations": [],
+    "schema_version": 1,
+    "table_count": 17,
+    "predictions": 7322,
+    "actions_unchanged": true
+  },
+  "research_targets": {
+    "roc_auc_0.85": false,
+    "recall_0.80": true
+  },
+  "synthetic_only": true,
+  "winner": "LightGBM",
+  "mode": "survey"
+}

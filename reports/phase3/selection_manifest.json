@@ -1,0 +1,21 @@
+{
+  "version": "0.3.0",
+  "selection_rule": "maximum validation-selection average precision; tie-break lower Brier",
+  "winner_algorithm": "LightGBM",
+  "winner_mode": "survey",
+  "mode_winners": {
+    "baseline": "CatBoost",
+    "survey": "LightGBM"
+  },
+  "calibration_rows": 3624,
+  "selection_rows": 3754,
+  "validation_gap_rows": 123,
+  "threshold": 0.13545327918505481,
+  "very_high": 0.3362901220262214,
+  "synthetic_only": true,
+  "split_sha256": {
+    "train": "2b84e7541d401af528ed09083328e041f4766aee6279f7527cd08a83905ab546",
+    "validation": "a9bd02c4396e5b806c69f951291d78f5b3105fea8308d5e8eee09f0b0935fce7",
+    "test": "df4c10342ee91d22399bb535e19062a1a5f387ef5dec7169f6f5d67de62e8a52"
+  }
+}
