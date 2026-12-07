@@ -5,12 +5,14 @@
 **A Human-Centred Causal and Agentic AI Framework for Healthcare Appointment Attendance**
 
 `Python` · `Jupyter Notebook` · `SQLite` · `Research prototype`  
-**v0.3.0 - Phase 3 of 12 - Synthetic data only**
+**v0.4.0 - Phase 4 of 12 - Synthetic data only**
 
 ## Overview
 CarePath-AI investigates synthetic healthcare appointment attendance, with causal intervention analysis and coordination under human supervision planned for future research. Phases 1 and 2 establish the relational foundation, longitudinal synthetic data, survey and leakage-aware preprocessing.
 
 Seven predictive algorithms compared across baseline and survey-enhanced features, temporal tuning, calibration, validation-based selection, held-out evaluation, reusable prediction engine and historical SQLite replay.
+
+TreeSHAP explanations of the frozen Phase 3 model, calibrated log-odds contributions, grouped feature attribution, global and individual plots, provenance and SQLite explanation retrieval.
 
 ## Release at a glance
 
@@ -18,14 +20,13 @@ Seven predictive algorithms compared across baseline and survey-enhanced feature
 | --- | ---: |
 | Synthetic appointments | 50,000 |
 | Fictional patients | 12,500 |
-| Selected model | Survey-enhanced LightGBM |
-| Held-out appointments | 7,322 |
-| ROC-AUC | 0.6857 |
-| Average precision | 0.3384 |
-| Recall | 82.99% |
-| Precision | 24.38% |
-| Accuracy | 47.12% |
-| Regression tests | 69/69 |
+| Explained predictions | 7,322 |
+| Transformed / grouped features | 50 / 27 |
+| Database tables | 19 |
+| Foreign key violations | 0 |
+| Max probability reconstruction error | 6.66e-16 |
+| Predictive ROC-AUC | 0.6857 (unchanged) |
+| Regression tests | 93/93 |
 
 Results are from original synthetic experiments, not real-world healthcare performance.
 
@@ -50,6 +51,7 @@ Run the notebooks in order using **Restart Kernel and Run All Cells**:
 
 1. `notebooks/Phase_02_Data_Engineering.ipynb` - generate synthetic data, splits and the integrated database.
 2. `notebooks/Phase_03_Predictive_AI.ipynb` - train and evaluate predictive models (`RETRAIN=True`) and generate the Phase 3 database.
+3. `notebooks/Phase_04_Explainable_AI.ipynb` - explain the generated Phase 3 model and create the Phase 4 database without retraining.
 
 Phase 1 can run separately. Each notebook runs tests for its own milestone. Generated datasets, databases and model binaries are excluded from Git. Only set `RETRAIN=False` if compatible trusted models and reports already exist locally. Back up local database changes before rerunning. Original reports are retained; regeneration may update them and their hashes. Once all required artefacts exist, run the full suite from the repository root:
 
@@ -68,7 +70,8 @@ Never load untrusted joblib files. Keep the directory structure intact.
 * [Phase 2 tests](reports/phase2/test_results.txt) · [Validation](reports/phase2/validation.json) · [Split summary](reports/phase2/split_summary.csv)
 
 * [Phase 3 notebook](notebooks/Phase_03_Predictive_AI.ipynb) · [Methodology](documentation/phase3_methodology.md) · [Metrics](reports/phase3/metrics.json) · [Tests](reports/phase3/test_results.txt)
-* [Release notes](release_notes/v0.3.0.md)
+* [Phase 4 notebook](notebooks/Phase_04_Explainable_AI.ipynb) · [Methodology](documentation/phase4_methodology.md) · [Explanation summary](reports/phase4/explanation_summary.json) · [Tests](reports/phase4/test_results.txt)
+* [Release notes](release_notes/v0.4.0.md)
 
 See the [changelog](CHANGELOG.md) for release history. The numerical results and test reports document the original development experiments. The automated tests and notebooks support reproducibility.
 
@@ -78,7 +81,7 @@ See the [changelog](CHANGELOG.md) for release history. The numerical results and
 | 1 | System architecture & foundations | Implemented |
 | 2 | Data engineering & patient survey | Implemented |
 | 3 | Predictive ML | Implemented |
-| 4 | Explainable AI | Not included |
+| 4 | Explainable AI | Implemented |
 | 5 | Causal AI | Not included |
 | 6 | Automated communication | Not included |
 | 7 | Patient chatbot | Not included |
@@ -89,7 +92,7 @@ See the [changelog](CHANGELOG.md) for release history. The numerical results and
 | 12 | Final research package | Not included |
 
 ## Responsible use and limitations
-All records and intervention effects are synthetic. The 0.85 ROC-AUC target was not met. The 0.80 recall target was met on synthetic data, with low precision and substantial review workload. Subgroup comparisons do not establish fairness. Risk scores are not causal effects. Never use scores to deny, cancel or deprioritise care. No trained causal estimator, live messaging, booking or NHS integration. Local SQLite is unencrypted; demo actor IDs are not authentication. Windows/macOS were not tested. Never use oracle values as predictors.
+All records and intervention effects are synthetic. The 0.85 ROC-AUC target was not met. The 0.80 recall target was met on synthetic data, with low precision and substantial review workload. Subgroup comparisons do not establish fairness. Risk scores are not causal effects. The original eight notebook code cells completed in two stages; uninterrupted Jupyter kernel execution was not verified. The original standalone regression suite passed. Attributions describe model associations, not causal effects or confirmed barriers. The original predictive limitations remain. Never use scores to deny, cancel or deprioritise care. No trained causal estimator, live messaging, booking or NHS integration. Local SQLite is unencrypted; demo actor IDs are not authentication. Windows/macOS were not tested. Never use oracle values as predictors.
 
 ## Citation and contribution transparency
 Please use [CITATION.cff](CITATION.cff) when citing this release. AI assistance was used in software development and documentation. The project remains a research prototype; independent adoption and research novelty have not been established.

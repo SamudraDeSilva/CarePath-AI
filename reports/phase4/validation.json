@@ -1,0 +1,93 @@
+{
+  "engineering_acceptance": "PASS",
+  "automated_tests": 93,
+  "phase4_tests": 24,
+  "manifest": {
+    "method": "TreeSHAP tree-path-dependent; calibrated log-odds",
+    "synthetic_only": true,
+    "model_sha256": "a50ac6af8ce09f5fa08a97cf01bf99cd23a066bd85e4cd4a36e7c2331a3758dd",
+    "source_db_sha256": "371dd3c61f40f9aa00ae84814516b9a5a1230509d6c7c98b5cab071d5f793e3d",
+    "test_sha256": "df4c10342ee91d22399bb535e19062a1a5f387ef5dec7169f6f5d67de62e8a52",
+    "shap_version": "0.50.0",
+    "rows": 7322
+  },
+  "database": {
+    "integrity_check": "ok",
+    "foreign_key_violations": [],
+    "schema_version": 1,
+    "table_count": 19,
+    "explanations": 7322,
+    "operational_counts_unchanged": true
+  },
+  "transformed_features": 50,
+  "grouped_features": 27,
+  "errors": {
+    "raw": 3.1086244689504383e-15,
+    "native": 0.0,
+    "probability": 6.661338147750939e-16
+  },
+  "reference_probability": 0.16456595539960545,
+  "missing_survey_rows": 1472,
+  "top_features": [
+    {
+      "feature": "lead_days",
+      "mean_abs_log_odds": 0.21521533465808018,
+      "mean_signed_log_odds": -0.0013959181911189983
+    },
+    {
+      "feature": "prior_no_show_rate",
+      "mean_abs_log_odds": 0.20495743284200296,
+      "mean_signed_log_odds": 0.06408615968787863
+    },
+    {
+      "feature": "area_deprivation_proxy",
+      "mean_abs_log_odds": 0.18517207504698,
+      "mean_signed_log_odds": 0.00333737976635024
+    },
+    {
+      "feature": "transport_difficulty",
+      "mean_abs_log_odds": 0.1754637267143704,
+      "mean_signed_log_odds": 0.0016292900484333802
+    },
+    {
+      "feature": "survey_responded",
+      "mean_abs_log_odds": 0.11224722734367777,
+      "mean_signed_log_odds": 0.003946484107561252
+    },
+    {
+      "feature": "timing_conflict",
+      "mean_abs_log_odds": 0.09162356417608465,
+      "mean_signed_log_odds": 0.0012762038987154047
+    },
+    {
+      "feature": "attendance_confidence",
+      "mean_abs_log_odds": 0.0699949063504436,
+      "mean_signed_log_odds": 0.002095380160658874
+    },
+    {
+      "feature": "caring_responsibility",
+      "mean_abs_log_odds": 0.06163234408844758,
+      "mean_signed_log_odds": -0.0022589437692524745
+    },
+    {
+      "feature": "financial_difficulty",
+      "mean_abs_log_odds": 0.05844069417970324,
+      "mean_signed_log_odds": -0.0006660741139805279
+    },
+    {
+      "feature": "accessibility_need",
+      "mean_abs_log_odds": 0.055456046275666304,
+      "mean_signed_log_odds": 0.0008093262565445166
+    }
+  ],
+  "example_ids": {
+    "highest_risk": "R-A-03436-5",
+    "lowest_risk": "R-A-06261-5",
+    "missing_survey": "R-A-00978-4"
+  },
+  "model_unchanged": true,
+  "source_database_unchanged": true,
+  "phase3_roc_auc": 0.6857089108571378,
+  "synthetic_only": true,
+  "notebook_execution": "All 8 code cells executed in two stages; uninterrupted Jupyter kernel run not verified (connection interrupted during tests)."
+}
