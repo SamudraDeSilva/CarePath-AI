@@ -1,0 +1,548 @@
+{
+  "highest_risk": {
+    "appointment_id": "R-A-03436-5",
+    "method": "TreeSHAP tree-path-dependent; calibrated log-odds",
+    "synthetic_only": true,
+    "base_log_odds": -1.6246399691600628,
+    "reference_probability": 0.16456595539960545,
+    "predicted_probability": 0.6080685044747128,
+    "reconstructed_probability": 0.608068504474713,
+    "contributions": [
+      {
+        "feature": "age",
+        "value": 74,
+        "log_odds": 0.0015385000896798097
+      },
+      {
+        "feature": "distance_km",
+        "value": 29.4,
+        "log_odds": 0.090165609503857
+      },
+      {
+        "feature": "lead_days",
+        "value": 89,
+        "log_odds": 0.56274996092186
+      },
+      {
+        "feature": "prior_appointments",
+        "value": 4,
+        "log_odds": 0.008850077147894634
+      },
+      {
+        "feature": "prior_no_shows",
+        "value": 2,
+        "log_odds": 0.003991107695336393
+      },
+      {
+        "feature": "prior_cancellations",
+        "value": 0,
+        "log_odds": 0.00012008124046133667
+      },
+      {
+        "feature": "prior_no_show_rate",
+        "value": 0.5,
+        "log_odds": 0.41612033974316626
+      },
+      {
+        "feature": "appointment_hour",
+        "value": 8,
+        "log_odds": 0.049717456903236444
+      },
+      {
+        "feature": "weekday",
+        "value": 1,
+        "log_odds": 0.012515000249858837
+      },
+      {
+        "feature": "month",
+        "value": 12,
+        "log_odds": 0.01027534131483969
+      },
+      {
+        "feature": "sms_opt_in",
+        "value": 1,
+        "log_odds": -0.0003676549502876362
+      },
+      {
+        "feature": "vehicle_available",
+        "value": 0,
+        "log_odds": 0.01230981982972275
+      },
+      {
+        "feature": "area_deprivation_proxy",
+        "value": 5,
+        "log_odds": 0.3419257372975388
+      },
+      {
+        "feature": "age_band",
+        "value": "60-74",
+        "log_odds": -0.00016091889941785442
+      },
+      {
+        "feature": "department",
+        "value": "Physiotherapy",
+        "log_odds": 0.004186022561981935
+      },
+      {
+        "feature": "appointment_type",
+        "value": "New",
+        "log_odds": 0.1063302536998327
+      },
+      {
+        "feature": "employment",
+        "value": "retired",
+        "log_odds": 0.0027896656978303657
+      },
+      {
+        "feature": "preferred_channel",
+        "value": "sms",
+        "log_odds": 0.0011246739569598927
+      },
+      {
+        "feature": "survey_responded",
+        "value": 1,
+        "log_odds": -0.03247744265592086
+      },
+      {
+        "feature": "attendance_confidence",
+        "value": 6.0,
+        "log_odds": 0.11085673635506575
+      },
+      {
+        "feature": "support_consent",
+        "value": 0.0,
+        "log_odds": -0.008168673836098189
+      },
+      {
+        "feature": "transport_difficulty",
+        "value": 1.0,
+        "log_odds": 0.2694661455656175
+      },
+      {
+        "feature": "financial_difficulty",
+        "value": 0.0,
+        "log_odds": -0.02132827057769779
+      },
+      {
+        "feature": "accessibility_need",
+        "value": 1.0,
+        "log_odds": 0.16782113438975008
+      },
+      {
+        "feature": "timing_conflict",
+        "value": 0.0,
+        "log_odds": -0.03409238084494334
+      },
+      {
+        "feature": "language_support",
+        "value": 0.0,
+        "log_odds": -0.002420390952550567
+      },
+      {
+        "feature": "caring_responsibility",
+        "value": 0.0,
+        "log_odds": -0.009997483040684695
+      }
+    ],
+    "top_increasing": [
+      {
+        "feature": "lead_days",
+        "value": 89,
+        "log_odds": 0.56274996092186
+      },
+      {
+        "feature": "prior_no_show_rate",
+        "value": 0.5,
+        "log_odds": 0.41612033974316626
+      },
+      {
+        "feature": "area_deprivation_proxy",
+        "value": 5,
+        "log_odds": 0.3419257372975388
+      }
+    ],
+    "top_decreasing": [
+      {
+        "feature": "timing_conflict",
+        "value": 0.0,
+        "log_odds": -0.03409238084494334
+      },
+      {
+        "feature": "survey_responded",
+        "value": 1,
+        "log_odds": -0.03247744265592086
+      },
+      {
+        "feature": "financial_difficulty",
+        "value": 0.0,
+        "log_odds": -0.02132827057769779
+      }
+    ],
+    "notice": "Synthetic model association, not a causal effect or eligibility decision.",
+    "summary": "Estimated no-show risk 60.8%; model reference 16.5%. Factors increasing the model score: lead days (89); prior no show rate (0.5); area deprivation proxy (5). Factors decreasing it: timing conflict (0.0); survey responded (1); financial difficulty (0.0). Synthetic model association, not a causal effect or eligibility decision."
+  },
+  "lowest_risk": {
+    "appointment_id": "R-A-06261-5",
+    "method": "TreeSHAP tree-path-dependent; calibrated log-odds",
+    "synthetic_only": true,
+    "base_log_odds": -1.6246399691600628,
+    "reference_probability": 0.16456595539960545,
+    "predicted_probability": 0.04945180306695821,
+    "reconstructed_probability": 0.04945180306695814,
+    "contributions": [
+      {
+        "feature": "age",
+        "value": 19,
+        "log_odds": -0.03894609345391444
+      },
+      {
+        "feature": "distance_km",
+        "value": 5.7,
+        "log_odds": -0.016362001655391156
+      },
+      {
+        "feature": "lead_days",
+        "value": 10,
+        "log_odds": -0.3763553564721034
+      },
+      {
+        "feature": "prior_appointments",
+        "value": 4,
+        "log_odds": 0.004722524178482264
+      },
+      {
+        "feature": "prior_no_shows",
+        "value": 0,
+        "log_odds": -0.00017216760072482964
+      },
+      {
+        "feature": "prior_cancellations",
+        "value": 0,
+        "log_odds": 3.860742626088493e-05
+      },
+      {
+        "feature": "prior_no_show_rate",
+        "value": 0.0,
+        "log_odds": -0.11167349736728821
+      },
+      {
+        "feature": "appointment_hour",
+        "value": 10,
+        "log_odds": -0.047558453286380274
+      },
+      {
+        "feature": "weekday",
+        "value": 4,
+        "log_odds": -0.01117014540219158
+      },
+      {
+        "feature": "month",
+        "value": 9,
+        "log_odds": -0.006156400754812418
+      },
+      {
+        "feature": "sms_opt_in",
+        "value": 1,
+        "log_odds": -0.0001267369586240974
+      },
+      {
+        "feature": "vehicle_available",
+        "value": 1,
+        "log_odds": -0.010496233849415348
+      },
+      {
+        "feature": "area_deprivation_proxy",
+        "value": 1,
+        "log_odds": -0.18512776218443114
+      },
+      {
+        "feature": "age_band",
+        "value": "18-29",
+        "log_odds": 1.0872179611583704e-06
+      },
+      {
+        "feature": "department",
+        "value": "Diabetes",
+        "log_odds": -9.748749332201548e-05
+      },
+      {
+        "feature": "appointment_type",
+        "value": "Follow-up",
+        "log_odds": -0.020894289603380196
+      },
+      {
+        "feature": "employment",
+        "value": "not_employed",
+        "log_odds": -0.039138241127890695
+      },
+      {
+        "feature": "preferred_channel",
+        "value": "sms",
+        "log_odds": -0.00027268890929964284
+      },
+      {
+        "feature": "survey_responded",
+        "value": 1,
+        "log_odds": -0.08443475237092188
+      },
+      {
+        "feature": "attendance_confidence",
+        "value": 8.0,
+        "log_odds": -0.029227348902534547
+      },
+      {
+        "feature": "support_consent",
+        "value": 0.0,
+        "log_odds": -0.03647466329798852
+      },
+      {
+        "feature": "transport_difficulty",
+        "value": 0.0,
+        "log_odds": -0.11016769631932703
+      },
+      {
+        "feature": "financial_difficulty",
+        "value": 0.0,
+        "log_odds": -0.03973034202216922
+      },
+      {
+        "feature": "accessibility_need",
+        "value": 0.0,
+        "log_odds": -0.035615644442941366
+      },
+      {
+        "feature": "timing_conflict",
+        "value": 0.0,
+        "log_odds": -0.08373727071287432
+      },
+      {
+        "feature": "language_support",
+        "value": 0.0,
+        "log_odds": -0.005374467197624532
+      },
+      {
+        "feature": "caring_responsibility",
+        "value": 0.0,
+        "log_odds": -0.046852856016064065
+      }
+    ],
+    "top_increasing": [
+      {
+        "feature": "prior_appointments",
+        "value": 4,
+        "log_odds": 0.004722524178482264
+      },
+      {
+        "feature": "prior_cancellations",
+        "value": 0,
+        "log_odds": 3.860742626088493e-05
+      },
+      {
+        "feature": "age_band",
+        "value": "18-29",
+        "log_odds": 1.0872179611583704e-06
+      }
+    ],
+    "top_decreasing": [
+      {
+        "feature": "lead_days",
+        "value": 10,
+        "log_odds": -0.3763553564721034
+      },
+      {
+        "feature": "area_deprivation_proxy",
+        "value": 1,
+        "log_odds": -0.18512776218443114
+      },
+      {
+        "feature": "prior_no_show_rate",
+        "value": 0.0,
+        "log_odds": -0.11167349736728821
+      }
+    ],
+    "notice": "Synthetic model association, not a causal effect or eligibility decision.",
+    "summary": "Estimated no-show risk 4.9%; model reference 16.5%. Factors increasing the model score: prior appointments (4); prior cancellations (0); age band (18-29). Factors decreasing it: lead days (10); area deprivation proxy (1); prior no show rate (0.0). Synthetic model association, not a causal effect or eligibility decision."
+  },
+  "missing_survey": {
+    "appointment_id": "R-A-00978-4",
+    "method": "TreeSHAP tree-path-dependent; calibrated log-odds",
+    "synthetic_only": true,
+    "base_log_odds": -1.6246399691600628,
+    "reference_probability": 0.16456595539960545,
+    "predicted_probability": 0.548935325036945,
+    "reconstructed_probability": 0.5489353250369445,
+    "contributions": [
+      {
+        "feature": "age",
+        "value": 61,
+        "log_odds": -0.009449863305681492
+      },
+      {
+        "feature": "distance_km",
+        "value": 20.5,
+        "log_odds": 0.03141071256138196
+      },
+      {
+        "feature": "lead_days",
+        "value": 88,
+        "log_odds": 0.5301845811987729
+      },
+      {
+        "feature": "prior_appointments",
+        "value": 3,
+        "log_odds": 0.0110898510542055
+      },
+      {
+        "feature": "prior_no_shows",
+        "value": 3,
+        "log_odds": 0.0007143929240073167
+      },
+      {
+        "feature": "prior_cancellations",
+        "value": 0,
+        "log_odds": 4.6291221527780936e-05
+      },
+      {
+        "feature": "prior_no_show_rate",
+        "value": 1.0,
+        "log_odds": 0.697055713595389
+      },
+      {
+        "feature": "appointment_hour",
+        "value": 14,
+        "log_odds": -0.025533984975489945
+      },
+      {
+        "feature": "weekday",
+        "value": 2,
+        "log_odds": 0.00887070186540806
+      },
+      {
+        "feature": "month",
+        "value": 11,
+        "log_odds": 0.0021832161618853584
+      },
+      {
+        "feature": "sms_opt_in",
+        "value": 1,
+        "log_odds": -9.134697977064639e-05
+      },
+      {
+        "feature": "vehicle_available",
+        "value": 0,
+        "log_odds": 0.008557809019620898
+      },
+      {
+        "feature": "area_deprivation_proxy",
+        "value": 5,
+        "log_odds": 0.3504366861861912
+      },
+      {
+        "feature": "age_band",
+        "value": "60-74",
+        "log_odds": -0.0005158963787142074
+      },
+      {
+        "feature": "department",
+        "value": "Diagnostics",
+        "log_odds": -0.013353305870300243
+      },
+      {
+        "feature": "appointment_type",
+        "value": "New",
+        "log_odds": 0.17183903709766807
+      },
+      {
+        "feature": "employment",
+        "value": "employed",
+        "log_odds": 0.004480048655008268
+      },
+      {
+        "feature": "preferred_channel",
+        "value": "sms",
+        "log_odds": 2.1068948312699508e-05
+      },
+      {
+        "feature": "survey_responded",
+        "value": 0,
+        "log_odds": 0.19014001302468878
+      },
+      {
+        "feature": "attendance_confidence",
+        "value": null,
+        "log_odds": 0.011801518799738779
+      },
+      {
+        "feature": "support_consent",
+        "value": null,
+        "log_odds": 0.0019887156775099846
+      },
+      {
+        "feature": "transport_difficulty",
+        "value": null,
+        "log_odds": -0.06861700857038029
+      },
+      {
+        "feature": "financial_difficulty",
+        "value": null,
+        "log_odds": -0.012868667169389782
+      },
+      {
+        "feature": "accessibility_need",
+        "value": null,
+        "log_odds": -0.021211652535417198
+      },
+      {
+        "feature": "timing_conflict",
+        "value": null,
+        "log_odds": -0.023606937374930085
+      },
+      {
+        "feature": "language_support",
+        "value": null,
+        "log_odds": -0.004586839573812999
+      },
+      {
+        "feature": "caring_responsibility",
+        "value": null,
+        "log_odds": -0.01997498924742094
+      }
+    ],
+    "top_increasing": [
+      {
+        "feature": "prior_no_show_rate",
+        "value": 1.0,
+        "log_odds": 0.697055713595389
+      },
+      {
+        "feature": "lead_days",
+        "value": 88,
+        "log_odds": 0.5301845811987729
+      },
+      {
+        "feature": "area_deprivation_proxy",
+        "value": 5,
+        "log_odds": 0.3504366861861912
+      }
+    ],
+    "top_decreasing": [
+      {
+        "feature": "transport_difficulty",
+        "value": null,
+        "log_odds": -0.06861700857038029
+      },
+      {
+        "feature": "appointment_hour",
+        "value": 14,
+        "log_odds": -0.025533984975489945
+      },
+      {
+        "feature": "timing_conflict",
+        "value": null,
+        "log_odds": -0.023606937374930085
+      }
+    ],
+    "notice": "Synthetic model association, not a causal effect or eligibility decision.",
+    "summary": "Estimated no-show risk 54.9%; model reference 16.5%. Factors increasing the model score: prior no show rate (1.0); lead days (88); area deprivation proxy (5). Factors decreasing it: transport difficulty (not reported); appointment hour (14); timing conflict (not reported). Synthetic model association, not a causal effect or eligibility decision."
+  }
+}

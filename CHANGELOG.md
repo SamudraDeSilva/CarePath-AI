@@ -2,6 +2,15 @@
 
 Development milestones (not historical public release dates).
 
+## [0.4.0]
+
+- Added TreeSHAP explanations for 7,322 held-out predictions from the frozen Phase 3 model.
+- Added calibrated log-odds contributions, grouped features, global and local visualisations and two SQLite explanation tables.
+- Added 24 regression tests (93 total in original development run).
+- Scoped Phase 4 notebook regression discovery to Phases 1-4.
+- Updated SHAP dependency, documentation and citation metadata.
+- Original notebook completed in two stages; uninterrupted execution was not verified. Predictive performance is unchanged.
+
 ## [0.3.0]
 
 - Added seven predictive algorithms across two feature sets, temporal tuning, calibration and validation-based model selection.
