@@ -1,0 +1,15 @@
+{
+  "returncode": 0,
+  "automated_tests": 122,
+  "engineering_acceptance": "PASS",
+  "database": {
+    "integrity_check": "ok",
+    "foreign_key_violations": [],
+    "schema_version": 1,
+    "table_count": 24,
+    "prior_counts_preserved": true,
+    "counterfactual_rows": 29288
+  },
+  "oracle_stage_preserved_frozen_outputs": true,
+  "source_unchanged": true
+}
