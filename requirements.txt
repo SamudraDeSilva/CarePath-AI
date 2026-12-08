@@ -1,4 +1,5 @@
 # Runtime: Python 3.11-3.13 with SQLite JSON functions.
+
 # Phase 1 core service uses the standard library; later phases require the dependencies below.
 notebook>=7,<8
 ipykernel>=6,<8
@@ -18,3 +19,8 @@ catboost==1.2.8
 
 # Phase 4
 shap==0.50.0
+
+# Phase 5: DAG, numerical estimation and controlled parallelism
+networkx>=3.6,<4
+scipy>=1.15,<2
+threadpoolctl>=3.5,<4

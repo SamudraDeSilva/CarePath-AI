@@ -1,0 +1,98 @@
+{
+  "synthetic_only": true,
+  "seed": 20261126,
+  "development_rows": 38354,
+  "target_rows": 7322,
+  "development_patients": 12335,
+  "target_patients": 5739,
+  "patients_shared_across_time": 5595,
+  "folds": [
+    {
+      "fold": 0,
+      "train_rows": 25569,
+      "validation_rows": 12785,
+      "patient_overlap": 0
+    },
+    {
+      "fold": 1,
+      "train_rows": 25569,
+      "validation_rows": 12785,
+      "patient_overlap": 0
+    },
+    {
+      "fold": 2,
+      "train_rows": 25570,
+      "validation_rows": 12784,
+      "patient_overlap": 0
+    }
+  ],
+  "oof_coverage_exact": true,
+  "feature_allowlist": [
+    "age",
+    "distance_km",
+    "lead_days",
+    "prior_appointments",
+    "prior_no_shows",
+    "prior_cancellations",
+    "prior_no_show_rate",
+    "appointment_hour",
+    "weekday",
+    "month",
+    "sms_opt_in",
+    "vehicle_available",
+    "area_deprivation_proxy",
+    "age_band",
+    "department",
+    "appointment_type",
+    "employment",
+    "preferred_channel",
+    "survey_responded",
+    "attendance_confidence",
+    "support_consent",
+    "transport_difficulty",
+    "financial_difficulty",
+    "accessibility_need",
+    "timing_conflict",
+    "language_support",
+    "caring_responsibility"
+  ],
+  "assignment_features": [
+    "sms_opt_in",
+    "prior_no_show_rate",
+    "vehicle_available",
+    "transport_difficulty",
+    "financial_difficulty",
+    "timing_conflict",
+    "caring_responsibility"
+  ],
+  "forest": {
+    "reminder_offer": {
+      "trees": 80,
+      "all_honest": true,
+      "development_pair_rows": 22231
+    },
+    "transport_offer": {
+      "trees": 80,
+      "all_honest": true,
+      "development_pair_rows": 19024
+    },
+    "scheduling_offer": {
+      "trees": 80,
+      "all_honest": true,
+      "development_pair_rows": 18585
+    }
+  },
+  "propensity_log_loss": 1.3303331708690223,
+  "observed_outcome_brier": 0.14329813922632376,
+  "oracle_used_for_fitting": false,
+  "estimand": "Held-out active appointment mean risk difference vs usual care; negative favours offer",
+  "frozen_observed_outputs": {
+    "counterfactuals.csv": "2276a259c44b05f91dd47e5e8ab332511f515cd2e951931c3ac861deaebe42dc",
+    "ate.csv": "a729daf821a8d207a8b8613b1aa31a3cf45d8337bc1e2826828c0feef75f6169",
+    "cate.csv": "c72c541bdf92925abf66ccbdc4951e077b51e607dc36abf2f6f428dabdbf037b",
+    "sensitivity.csv": "0cacf572b3bd86b931108e2d3782d3e2130472ea4179800ddef5ee77be9914d2",
+    "overlap.csv": "053f87b83e2495c5a0a3795b65e3af05b93a90faa620a64763270c36ffba72c0",
+    "balance.csv": "433ed86346b34c8844d239714d564c24d45621e0e103baea7930e8b576f753d4"
+  },
+  "observed_sha256": "7eff90ba0b4eb93d86f6f10b6035d447b047383b10cf8418957896485f3c0865"
+}

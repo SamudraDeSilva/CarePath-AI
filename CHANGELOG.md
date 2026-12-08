@@ -2,6 +2,15 @@
 
 Development milestones (not historical public release dates).
 
+## [0.5.0]
+
+- Added explicit causal DAG, observed-only multi-arm propensity scores and overlap/balance diagnostics.
+- Added IPW, Hajek, g-computation, orthogonal AIPW/DML, DR-learner and custom honest orthogonal causal forest.
+- Added held-out conditional effects, counterfactual risk analysis, sensitivity checks and separate oracle benchmarking.
+- Added five research tables and a simulated audit event; previous database snapshots preserved.
+- Added Phase 5 methodology, executed notebook, 29 new regression tests (122 total passed) and research reports.
+- All effects synthetic; no clinical validation or operational action.
+
 ## [0.4.0]
 
 - Added TreeSHAP explanations for 7,322 held-out predictions from the frozen Phase 3 model.
