@@ -1,0 +1,77 @@
+{
+  "version": "0.6.0",
+  "notice": "Synthetic offline replay only; no messages sent or appointments modified.",
+  "policy": {
+    "mode": "offline_simulation",
+    "allow_external_calls": false,
+    "allow_real_patient_data": false,
+    "risk_threshold": 0.3,
+    "minimum_reminder_benefit": 0.02,
+    "reminder_hours_before": 24,
+    "review_delay_minutes": 60,
+    "retry_delay_minutes": 15,
+    "max_attempts": 3,
+    "seed": 20261126,
+    "simulated_review_rejection_probability": 0.08,
+    "simulated_withdrawal_probability": 0.04,
+    "simulated_permanent_failure_probability": 0.04,
+    "simulated_transient_failure_probability": 0.18,
+    "simulated_reply_probability": 0.55
+  },
+  "source_sha256": "86162458503c835de5fb77f52ebcfa6f3e831b80e2a9db07527c54a211fc7329",
+  "database": {
+    "integrity_check": "ok",
+    "foreign_key_violations": [],
+    "schema_version": 1,
+    "table_count": 32
+  },
+  "candidates": 7322,
+  "selection": {
+    "below_risk": 4904,
+    "no_consent": 1514,
+    "propose": 902,
+    "below_benefit": 2
+  },
+  "jobs": 902,
+  "terminal_states": {
+    "delivered": 758,
+    "rejected": 69,
+    "failed": 43,
+    "blocked_consent": 32
+  },
+  "reviews": {
+    "approve": 833,
+    "reject": 69
+  },
+  "attempts": 941,
+  "attempt_results": {
+    "delivered": 758,
+    "transient_failure": 140,
+    "permanent_failure": 43
+  },
+  "replies": {
+    "confirm": 287,
+    "change_request": 64,
+    "help_request": 48,
+    "opt_out": 16
+  },
+  "consent_events": 49,
+  "validation": {
+    "db_integrity": true,
+    "foreign_keys": true,
+    "candidate_coverage": true,
+    "proposal_coverage": true,
+    "unique_jobs": true,
+    "independent_reviews": true,
+    "no_unauthorised_attempts": true,
+    "terminal_states": true,
+    "delivery_unique": true,
+    "delivery_consistency": true,
+    "attempt_cap": true,
+    "replies_delivered": true,
+    "event_chronology": true,
+    "no_live_provider": true,
+    "generic_messages": true,
+    "phase5_unchanged": true
+  }
+}

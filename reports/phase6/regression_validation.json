@@ -1,0 +1,23 @@
+{
+  "returncode": 0,
+  "automated_tests": 159,
+  "engineering_validation": "PASS",
+  "replay_checks": {
+    "db_integrity": true,
+    "foreign_keys": true,
+    "candidate_coverage": true,
+    "proposal_coverage": true,
+    "unique_jobs": true,
+    "independent_reviews": true,
+    "no_unauthorised_attempts": true,
+    "terminal_states": true,
+    "delivery_unique": true,
+    "delivery_consistency": true,
+    "attempt_cap": true,
+    "replies_delivered": true,
+    "event_chronology": true,
+    "no_live_provider": true,
+    "generic_messages": true,
+    "phase5_unchanged": true
+  }
+}

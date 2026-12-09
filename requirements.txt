@@ -1,5 +1,4 @@
 # Runtime: Python 3.11-3.13 with SQLite JSON functions.
-
 # Phase 1 core service uses the standard library; later phases require the dependencies below.
 notebook>=7,<8
 ipykernel>=6,<8

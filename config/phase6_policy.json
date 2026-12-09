@@ -1,0 +1,17 @@
+{
+  "mode": "offline_simulation",
+  "allow_external_calls": false,
+  "allow_real_patient_data": false,
+  "risk_threshold": 0.30,
+  "minimum_reminder_benefit": 0.02,
+  "reminder_hours_before": 24,
+  "review_delay_minutes": 60,
+  "retry_delay_minutes": 15,
+  "max_attempts": 3,
+  "seed": 20261126,
+  "simulated_review_rejection_probability": 0.08,
+  "simulated_withdrawal_probability": 0.04,
+  "simulated_permanent_failure_probability": 0.04,
+  "simulated_transient_failure_probability": 0.18,
+  "simulated_reply_probability": 0.55
+}

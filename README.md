@@ -5,7 +5,7 @@
 **A Human-Centred Causal and Agentic AI Framework for Healthcare Appointment Attendance**
 
 `Python` · `Jupyter Notebook` · `SQLite` · `Research prototype`  
-**v0.5.0 - Phase 5 of 12 - Synthetic data only**
+**v0.6.0 - Phase 6 of 12 - Synthetic data only**
 
 ## Overview
 CarePath-AI investigates synthetic healthcare appointment attendance, with synthetic causal intervention analysis and coordination under human supervision planned for later phases. Phases 1 and 2 establish the relational foundation, longitudinal synthetic data, survey and leakage-aware preprocessing.
@@ -16,6 +16,8 @@ TreeSHAP explanations of the frozen Phase 3 model, calibrated log-odds contribut
 
 Phase 5 introduces observed-only multi-arm propensity estimation, orthogonal AIPW/DML, conditional effects, a custom honest causal forest, counterfactual comparisons, sensitivity analysis and a separate oracle benchmark.
 
+Phase 6 connects the frozen predictive and causal outputs to an offline historical SMS simulation with consent-aware screening, independent simulated review, scheduling, retries, structured responses and a separate audit ledger. No live messages or appointment changes are made.
+
 ## Release at a glance
 
 | Metric | Result |
@@ -24,14 +26,18 @@ Phase 5 introduces observed-only multi-arm propensity estimation, orthogonal AIP
 | Fictional patients | 12,500 |
 | Explained predictions | 7,322 |
 | Transformed / grouped features | 50 / 27 |
-| Database tables | 24 |
+| Database tables | 32 |
 | Causal target appointments | 7,322 |
 | Counterfactual arm rows | 29,288 |
 | Average-effect comparisons | 21 |
 | Foreign key violations | 0 |
 | Max probability reconstruction error | 6.66e-16 |
 | Predictive ROC-AUC | 0.6857 (unchanged) |
-| Regression tests | 122/122 |
+| Regression tests | 159/159 |
+| SMS candidates screened | 7,322 |
+| Reminder proposals | 902 |
+| Simulated deliveries | 758 |
+| Consent-blocked jobs | 32 |
 
 Results are from original synthetic experiments, not real-world healthcare performance.
 
@@ -60,6 +66,8 @@ Run the notebooks in order using **Restart Kernel and Run All Cells**:
 
 4. `notebooks/Phase_05_Causal_AI.ipynb` - estimate synthetic causal effects, benchmark against the frozen oracle, extend the database and run regression tests.
 
+5. `notebooks/Phase_06_Automated_SMS.ipynb` - replay the held-out appointments, generate figures from code, extend the database and execute regression tests.
+
 Phase 1 can run separately. Each notebook runs tests for its own milestone. Generated datasets, databases and model binaries are excluded from Git. Only set `RETRAIN=False` if compatible trusted models and reports already exist locally. Back up local database changes before rerunning. Original reports are retained; regeneration may update them and their hashes. Once all required artefacts exist, run the full suite from the repository root:
 
 ```sh
@@ -79,7 +87,8 @@ Never load untrusted joblib files. Keep the directory structure intact.
 * [Phase 3 notebook](notebooks/Phase_03_Predictive_AI.ipynb) · [Methodology](documentation/phase3_methodology.md) · [Metrics](reports/phase3/metrics.json) · [Tests](reports/phase3/test_results.txt)
 * [Phase 4 notebook](notebooks/Phase_04_Explainable_AI.ipynb) · [Methodology](documentation/phase4_methodology.md) · [Explanation summary](reports/phase4/explanation_summary.json) · [Tests](reports/phase4/test_results.txt)
 * [Phase 5 notebook](notebooks/Phase_05_Causal_AI.ipynb) · [Methodology](documentation/phase5_methodology.md) · [Summary](reports/phase5/summary.json) · [Validation](reports/phase5/validation.json) · [Tests](reports/phase5/test_results.txt)
-* [Release notes](release_notes/v0.5.0.md)
+* [Phase 6 notebook](notebooks/Phase_06_Automated_SMS.ipynb) · [Methodology and data dictionary](documentation/phase6_methodology.md) · [Summary](reports/phase6/summary.json) · [Validation](reports/phase6/regression_validation.json) · [Tests](reports/phase6/test_results.txt)
+* [Release notes](release_notes/v0.6.0.md)
 
 See the [changelog](CHANGELOG.md) for release history. The numerical results and test reports document the original development experiments. The automated tests and notebooks support reproducibility.
 
@@ -91,7 +100,7 @@ See the [changelog](CHANGELOG.md) for release history. The numerical results and
 | 3 | Predictive ML | Implemented |
 | 4 | Explainable AI | Implemented |
 | 5 | Causal AI | Implemented |
-| 6 | Automated communication | Not included |
+| 6 | Automated communication | Implemented |
 | 7 | Patient chatbot | Not included |
 | 8 | Agentic AI | Not included |
 | 9 | Transport coordination | Not included |
