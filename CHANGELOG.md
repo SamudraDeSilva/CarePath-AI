@@ -2,6 +2,15 @@
 
 Development milestones (not historical public release dates).
 
+## [0.6.0]
+
+- Added a configurable consent-aware historical SMS screening policy using frozen Phase 3 prediction and Phase 5 reminder CATE.
+- Added independent simulated approval, due-time and expiry controls, offline delivery, retry limits, deduplication and structured reply handling.
+- Added patient-level opt-out suppression, eight SQLite tables and a separate append-only audit ledger; original Phase 5 database retained unchanged.
+- Replayed 7,322 appointments, producing 902 proposed reminders and 758 simulated deliveries. All counts are synthetic.
+- Added 37 regression tests (159/159 cumulative tests passed), an executed notebook with code-generated diagrams and figures, methodology, validation and release notes.
+- No live provider, real patient data, appointment changes, chatbot or clinical validation.
+
 ## [0.5.0]
 
 - Added explicit causal DAG, observed-only multi-arm propensity scores and overlap/balance diagnostics.
