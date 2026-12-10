@@ -1,0 +1,297 @@
+test_analyst_write_denied (test_foundation.FoundationTests.test_analyst_write_denied) ... Database transaction rolled back: PermissionError
+ok
+test_audit_immutable (test_foundation.FoundationTests.test_audit_immutable) ... Database transaction rolled back: IntegrityError
+Database transaction rolled back: IntegrityError
+ok
+test_cancelled_appointment_sms_blocked (test_foundation.FoundationTests.test_cancelled_appointment_sms_blocked) ... Database transaction rolled back: IntegrityError
+ok
+test_config_offline (test_foundation.FoundationTests.test_config_offline) ... ok
+test_confirmation_requires_approval (test_foundation.FoundationTests.test_confirmation_requires_approval) ... Database transaction rolled back: ValueError
+ok
+test_coordinator_cannot_approve (test_foundation.FoundationTests.test_coordinator_cannot_approve) ... Database transaction rolled back: PermissionError
+Database transaction rolled back: IntegrityError
+ok
+test_cross_appointment_message (test_foundation.FoundationTests.test_cross_appointment_message) ... Database transaction rolled back: IntegrityError
+ok
+test_decision_immutable (test_foundation.FoundationTests.test_decision_immutable) ... Database transaction rolled back: IntegrityError
+ok
+test_direct_status_bypass_blocked (test_foundation.FoundationTests.test_direct_status_bypass_blocked) ... Database transaction rolled back: IntegrityError
+ok
+test_duplicate_patient (test_foundation.FoundationTests.test_duplicate_patient) ... Database transaction rolled back: IntegrityError
+ok
+test_foreign_key (test_foundation.FoundationTests.test_foreign_key) ... Database transaction rolled back: IntegrityError
+ok
+test_inactive_reviewer_denied (test_foundation.FoundationTests.test_inactive_reviewer_denied) ... Database transaction rolled back: PermissionError
+ok
+test_ineligible_booking_blocked (test_foundation.FoundationTests.test_ineligible_booking_blocked) ... Database transaction rolled back: IntegrityError
+ok
+test_integrity_and_schema (test_foundation.FoundationTests.test_integrity_and_schema) ... ok
+test_invalid_probability (test_foundation.FoundationTests.test_invalid_probability) ... Database transaction rolled back: IntegrityError
+ok
+test_late_pickup_blocked (test_foundation.FoundationTests.test_late_pickup_blocked) ... Database transaction rolled back: IntegrityError
+ok
+test_real_patient_flag_blocked (test_foundation.FoundationTests.test_real_patient_flag_blocked) ... Database transaction rolled back: IntegrityError
+ok
+test_rejected_referral_blocked (test_foundation.FoundationTests.test_rejected_referral_blocked) ... Database transaction rolled back: IntegrityError
+ok
+test_repeat_initialisation_and_seed (test_foundation.FoundationTests.test_repeat_initialisation_and_seed) ... ok
+test_sms_consent_required (test_foundation.FoundationTests.test_sms_consent_required) ... Database transaction rolled back: IntegrityError
+ok
+test_sms_idempotency (test_foundation.FoundationTests.test_sms_idempotency) ... ok
+test_sms_key_conflict (test_foundation.FoundationTests.test_sms_key_conflict) ... Database transaction rolled back: ValueError
+ok
+test_support_consent_required (test_foundation.FoundationTests.test_support_consent_required) ... Database transaction rolled back: IntegrityError
+ok
+test_transaction_rollback (test_foundation.FoundationTests.test_transaction_rollback) ... Database transaction rolled back: RuntimeError
+ok
+test_unapproved_referral_blocked (test_foundation.FoundationTests.test_unapproved_referral_blocked) ... Database transaction rolled back: IntegrityError
+ok
+test_unknown_schema_refused (test_foundation.FoundationTests.test_unknown_schema_refused) ... Database transaction rolled back: ValueError
+ok
+test_valid_journey (test_foundation.FoundationTests.test_valid_journey) ... ok
+test_withdrawn_consent_blocks_booking (test_foundation.FoundationTests.test_withdrawn_consent_blocks_booking) ... Database transaction rolled back: IntegrityError
+ok
+test_baseline_and_survey (test_phase2.Phase2Tests.test_baseline_and_survey) ... ok
+test_conflicting_run_rejected (test_phase2.Phase2Tests.test_conflicting_run_rejected) ... Database transaction rolled back: ValueError
+ok
+test_data_quality_all (test_phase2.Phase2Tests.test_data_quality_all) ... ok
+test_db_roundtrip (test_phase2.Phase2Tests.test_db_roundtrip) ... ok
+test_different_seed (test_phase2.Phase2Tests.test_different_seed) ... ok
+test_form_after_appointment_rejected (test_phase2.Phase2Tests.test_form_after_appointment_rejected) ... ok
+test_form_historical_rejected (test_phase2.Phase2Tests.test_form_historical_rejected) ... ok
+test_form_invalid_inputs (test_phase2.Phase2Tests.test_form_invalid_inputs) ... ok
+test_form_rollback (test_phase2.Phase2Tests.test_form_rollback) ... Database transaction rolled back: RuntimeError
+ok
+test_form_submission (test_phase2.Phase2Tests.test_form_submission) ... ok
+test_idempotence (test_phase2.Phase2Tests.test_idempotence) ... ok
+test_missing_is_not_no (test_phase2.Phase2Tests.test_missing_is_not_no) ... ok
+test_no_post_index_features (test_phase2.Phase2Tests.test_no_post_index_features) ... ok
+test_oracle_probabilities (test_phase2.Phase2Tests.test_oracle_probabilities) ... ok
+test_preprocessing_train_only (test_phase2.Phase2Tests.test_preprocessing_train_only) ... ok
+test_reproducible (test_phase2.Phase2Tests.test_reproducible) ... ok
+test_research_fk_enforced (test_phase2.Phase2Tests.test_research_fk_enforced) ... Database transaction rolled back: IntegrityError
+ok
+test_temporal_label_availability (test_phase2.Phase2Tests.test_temporal_label_availability) ... ok
+test_unseen_category (test_phase2.Phase2Tests.test_unseen_category) ... ok
+C:\Users\SamudraDeSilva\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\sklearn\base.py:525: InconsistentVersionWarning: Trying to unpickle estimator SimpleImputer from version 1.8.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+C:\Users\SamudraDeSilva\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\sklearn\base.py:525: InconsistentVersionWarning: Trying to unpickle estimator StandardScaler from version 1.8.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+C:\Users\SamudraDeSilva\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\sklearn\base.py:525: InconsistentVersionWarning: Trying to unpickle estimator Pipeline from version 1.8.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+C:\Users\SamudraDeSilva\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\sklearn\base.py:525: InconsistentVersionWarning: Trying to unpickle estimator OneHotEncoder from version 1.8.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+C:\Users\SamudraDeSilva\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\sklearn\base.py:525: InconsistentVersionWarning: Trying to unpickle estimator MissingIndicator from version 1.8.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+C:\Users\SamudraDeSilva\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\sklearn\base.py:525: InconsistentVersionWarning: Trying to unpickle estimator ColumnTransformer from version 1.8.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+C:\Users\SamudraDeSilva\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\sklearn\base.py:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.8.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+C:\Users\SamudraDeSilva\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\sklearn\base.py:525: InconsistentVersionWarning: Trying to unpickle estimator LogisticRegression from version 1.8.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+test_all_experiments (test_phase3.Phase3Tests.test_all_experiments) ... ok
+test_counts (test_phase3.Phase3Tests.test_counts) ... ok
+test_database_integrity (test_phase3.Phase3Tests.test_database_integrity) ... ok
+test_database_prediction_roundtrip (test_phase3.Phase3Tests.test_database_prediction_roundtrip) ... ok
+test_feature_allowlist (test_phase3.Phase3Tests.test_feature_allowlist) ... ok
+test_folds (test_phase3.Phase3Tests.test_folds) ... ok
+test_input_fingerprints (test_phase3.Phase3Tests.test_input_fingerprints) ... ok
+test_metrics_reproduced (test_phase3.Phase3Tests.test_metrics_reproduced) ... ok
+test_missing_feature (test_phase3.Phase3Tests.test_missing_feature) ... ok
+test_missing_survey (test_phase3.Phase3Tests.test_missing_survey) ... ok
+test_no_leakage (test_phase3.Phase3Tests.test_no_leakage) ... ok
+test_no_new_actions (test_phase3.Phase3Tests.test_no_new_actions) ... ok
+test_probabilities (test_phase3.Phase3Tests.test_probabilities) ... ok
+test_registry (test_phase3.Phase3Tests.test_registry) ... ok
+test_risk_band (test_phase3.Phase3Tests.test_risk_band) ... ok
+test_selection (test_phase3.Phase3Tests.test_selection) ... ok
+test_target_independence (test_phase3.Phase3Tests.test_target_independence) ... ok
+test_threshold (test_phase3.Phase3Tests.test_threshold) ... ok
+test_tuning (test_phase3.Phase3Tests.test_tuning) ... ok
+test_unknown_category (test_phase3.Phase3Tests.test_unknown_category) ... ok
+test_unseen_cohort (test_phase3.Phase3Tests.test_unseen_cohort) ... ok
+test_validation_gap (test_phase3.Phase3Tests.test_validation_gap) ... ok
+C:\Users\SamudraDeSilva\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\sklearn\base.py:525: InconsistentVersionWarning: Trying to unpickle estimator SimpleImputer from version 1.8.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+C:\Users\SamudraDeSilva\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\sklearn\base.py:525: InconsistentVersionWarning: Trying to unpickle estimator StandardScaler from version 1.8.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+C:\Users\SamudraDeSilva\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\sklearn\base.py:525: InconsistentVersionWarning: Trying to unpickle estimator Pipeline from version 1.8.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+C:\Users\SamudraDeSilva\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\sklearn\base.py:525: InconsistentVersionWarning: Trying to unpickle estimator OneHotEncoder from version 1.8.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+C:\Users\SamudraDeSilva\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\sklearn\base.py:525: InconsistentVersionWarning: Trying to unpickle estimator MissingIndicator from version 1.8.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+C:\Users\SamudraDeSilva\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\sklearn\base.py:525: InconsistentVersionWarning: Trying to unpickle estimator ColumnTransformer from version 1.8.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+C:\Users\SamudraDeSilva\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\sklearn\base.py:525: InconsistentVersionWarning: Trying to unpickle estimator LabelEncoder from version 1.8.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+C:\Users\SamudraDeSilva\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\sklearn\base.py:525: InconsistentVersionWarning: Trying to unpickle estimator LogisticRegression from version 1.8.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+test_all_coverage (test_phase4.Phase4Tests.test_all_coverage) ... ok
+test_calibrated_all (test_phase4.Phase4Tests.test_calibrated_all) ... ok
+test_db_all_roundtrip (test_phase4.Phase4Tests.test_db_all_roundtrip) ... ok
+test_db_guard (test_phase4.Phase4Tests.test_db_guard) ... Database transaction rolled back: IntegrityError
+ok
+test_db_integrity (test_phase4.Phase4Tests.test_db_integrity) ... ok
+test_empty (test_phase4.Phase4Tests.test_empty) ... ok
+test_feature_mapping (test_phase4.Phase4Tests.test_feature_mapping) ... ok
+test_global_importance (test_phase4.Phase4Tests.test_global_importance) ... ok
+test_grouping (test_phase4.Phase4Tests.test_grouping) ... ok
+test_lookup (test_phase4.Phase4Tests.test_lookup) ... ok
+test_metadata (test_phase4.Phase4Tests.test_metadata) ... ok
+test_missing_feature (test_phase4.Phase4Tests.test_missing_feature) ... ok
+test_missing_survey (test_phase4.Phase4Tests.test_missing_survey) ... ok
+test_model_hash (test_phase4.Phase4Tests.test_model_hash) ... ok
+test_native_parity (test_phase4.Phase4Tests.test_native_parity) ... ok
+test_no_operational_changes (test_phase4.Phase4Tests.test_no_operational_changes) ... ok
+test_plots (test_phase4.Phase4Tests.test_plots) ... ok
+test_probability_unchanged (test_phase4.Phase4Tests.test_probability_unchanged) ... ok
+test_raw_additivity (test_phase4.Phase4Tests.test_raw_additivity) ... ok
+test_source_hash (test_phase4.Phase4Tests.test_source_hash) ... ok
+test_target_independence (test_phase4.Phase4Tests.test_target_independence) ... ok
+test_test_hash (test_phase4.Phase4Tests.test_test_hash) ... ok
+test_unknown_category (test_phase4.Phase4Tests.test_unknown_category) ... ok
+test_unknown_lookup (test_phase4.Phase4Tests.test_unknown_lookup) ... ok
+test_allowlist (test_phase5.Phase5Tests.test_allowlist) ... ok
+test_balance_and_overlap (test_phase5.Phase5Tests.test_balance_and_overlap) ... ok
+test_cate_means (test_phase5.Phase5Tests.test_cate_means) ... ok
+test_crossfit (test_phase5.Phase5Tests.test_crossfit) ... ok
+test_dag (test_phase5.Phase5Tests.test_dag) ... ok
+test_db_coverage (test_phase5.Phase5Tests.test_db_coverage) ... ok
+test_db_guard (test_phase5.Phase5Tests.test_db_guard) ... Database transaction rolled back: IntegrityError
+ok
+test_db_integrity (test_phase5.Phase5Tests.test_db_integrity) ... ok
+test_db_roundtrip (test_phase5.Phase5Tests.test_db_roundtrip) ... ok
+test_dml_manual (test_phase5.Phase5Tests.test_dml_manual) ... ok
+test_effect_arithmetic (test_phase5.Phase5Tests.test_effect_arithmetic) ... ok
+test_estimator_coverage (test_phase5.Phase5Tests.test_estimator_coverage) ... ok
+test_forest_honesty (test_phase5.Phase5Tests.test_forest_honesty) ... ok
+test_forest_known_effect (test_phase5.Phase5Tests.test_forest_known_effect) ... ok
+test_ipw_manual (test_phase5.Phase5Tests.test_ipw_manual) ... ok
+test_lookup (test_phase5.Phase5Tests.test_lookup) ... ok
+test_observed_load_does_not_open_oracle (test_phase5.Phase5Tests.test_observed_load_does_not_open_oracle) ... ok
+test_oracle_ate_manual (test_phase5.Phase5Tests.test_oracle_ate_manual) ... ok
+test_oracle_bias (test_phase5.Phase5Tests.test_oracle_bias) ... ok
+test_oracle_frozen_outputs (test_phase5.Phase5Tests.test_oracle_frozen_outputs) ... ok
+test_oracle_heterogeneity (test_phase5.Phase5Tests.test_oracle_heterogeneity) ... ok
+test_plots (test_phase5.Phase5Tests.test_plots) ... ok
+test_potential_risks (test_phase5.Phase5Tests.test_potential_risks) ... ok
+test_prior_tables_unchanged (test_phase5.Phase5Tests.test_prior_tables_unchanged) ... ok
+test_propensities (test_phase5.Phase5Tests.test_propensities) ... ok
+test_sensitivity_reference (test_phase5.Phase5Tests.test_sensitivity_reference) ... ok
+test_subgroup_counts (test_phase5.Phase5Tests.test_subgroup_counts) ... ok
+test_target_labels_and_oracle_columns_cannot_affect_nuisance (test_phase5.Phase5Tests.test_target_labels_and_oracle_columns_cannot_affect_nuisance) ... ok
+test_temporal_coverage (test_phase5.Phase5Tests.test_temporal_coverage) ... ok
+test_consent_rechecked_on_retry (test_phase6.Phase6GuardTests.test_consent_rechecked_on_retry) ... ok
+test_consent_withdrawn_after_review (test_phase6.Phase6GuardTests.test_consent_withdrawn_after_review) ... ok
+test_consent_withdrawn_before_review (test_phase6.Phase6GuardTests.test_consent_withdrawn_before_review) ... ok
+test_contact_ref_and_real_data_guard (test_phase6.Phase6GuardTests.test_contact_ref_and_real_data_guard) ... ok
+test_coordinator_no_approval (test_phase6.Phase6GuardTests.test_coordinator_no_approval) ... ok
+test_delivery_idempotent (test_phase6.Phase6GuardTests.test_delivery_idempotent) ... ok
+test_direct_approval_guard (test_phase6.Phase6GuardTests.test_direct_approval_guard) ... ok
+test_direct_attempt_guard (test_phase6.Phase6GuardTests.test_direct_attempt_guard) ... ok
+test_direct_delivery_guard (test_phase6.Phase6GuardTests.test_direct_delivery_guard) ... ok
+test_duplicate_job (test_phase6.Phase6GuardTests.test_duplicate_job) ... ok
+test_early_no_dispatch (test_phase6.Phase6GuardTests.test_early_no_dispatch) ... ok
+test_expired_no_dispatch (test_phase6.Phase6GuardTests.test_expired_no_dispatch) ... ok
+test_immutable_audit (test_phase6.Phase6GuardTests.test_immutable_audit) ... ok
+test_inactive_reviewer (test_phase6.Phase6GuardTests.test_inactive_reviewer) ... ok
+test_no_outcome_effect (test_phase6.Phase6GuardTests.test_no_outcome_effect) ... ok
+test_patient_optout_blocks_later_appointment (test_phase6.Phase6GuardTests.test_patient_optout_blocks_later_appointment) ... ok
+test_pending_no_dispatch (test_phase6.Phase6GuardTests.test_pending_no_dispatch) ... ok
+test_permanent_failure_no_retry (test_phase6.Phase6GuardTests.test_permanent_failure_no_retry) ... ok
+test_policy_unsafe_settings_rejected (test_phase6.Phase6GuardTests.test_policy_unsafe_settings_rejected) ... ok
+test_reject_terminal (test_phase6.Phase6GuardTests.test_reject_terminal) ... ok
+test_reply_idempotent_and_opt_out (test_phase6.Phase6GuardTests.test_reply_idempotent_and_opt_out) ... ok
+test_reply_requires_delivery (test_phase6.Phase6GuardTests.test_reply_requires_delivery) ... ok
+test_retry_limit_and_early_retry (test_phase6.Phase6GuardTests.test_retry_limit_and_early_retry) ... ok
+test_all_prior_tables_identical (test_phase6.Phase6ReplayTests.test_all_prior_tables_identical) ... ok
+test_all_validation (test_phase6.Phase6ReplayTests.test_all_validation) ... ok
+test_candidate_exact_coverage (test_phase6.Phase6ReplayTests.test_candidate_exact_coverage) ... ok
+test_counts_reconcile (test_phase6.Phase6ReplayTests.test_counts_reconcile) ... ok
+test_delivery_and_reply_arithmetic (test_phase6.Phase6ReplayTests.test_delivery_and_reply_arithmetic) ... ok
+test_graph_paths (test_phase6.Phase6ReplayTests.test_graph_paths) ... ok
+test_no_labels_or_oracle_in_policy (test_phase6.Phase6ReplayTests.test_no_labels_or_oracle_in_policy) ... ok
+test_optouts_are_patient_level (test_phase6.Phase6ReplayTests.test_optouts_are_patient_level) ... ok
+test_policy_arithmetic (test_phase6.Phase6ReplayTests.test_policy_arithmetic) ... ok
+test_report_roundtrip (test_phase6.Phase6ReplayTests.test_report_roundtrip) ... ok
+test_retry_spacing_and_result_reproduction (test_phase6.Phase6ReplayTests.test_retry_spacing_and_result_reproduction) ... ok
+test_review_rejection_has_no_attempt (test_phase6.Phase6ReplayTests.test_review_rejection_has_no_attempt) ... ok
+test_source_hash (test_phase6.Phase6ReplayTests.test_source_hash) ... ok
+test_table_count (test_phase6.Phase6ReplayTests.test_table_count) ... ok
+test_blank_text (test_phase7.DatabaseGuardTests.test_blank_text) ... ok
+test_clinical_handoff (test_phase7.DatabaseGuardTests.test_clinical_handoff) ... ok
+test_closed_session (test_phase7.DatabaseGuardTests.test_closed_session) ... ok
+test_direct_handoff_guard (test_phase7.DatabaseGuardTests.test_direct_handoff_guard) ... ok
+test_direct_optout_guard (test_phase7.DatabaseGuardTests.test_direct_optout_guard) ... ok
+test_direct_out_of_sequence (test_phase7.DatabaseGuardTests.test_direct_out_of_sequence) ... ok
+test_duplicate_session (test_phase7.DatabaseGuardTests.test_duplicate_session) ... ok
+test_expired_session (test_phase7.DatabaseGuardTests.test_expired_session) ... ok
+test_immutable_audit (test_phase7.DatabaseGuardTests.test_immutable_audit) ... ok
+test_immutable_turn (test_phase7.DatabaseGuardTests.test_immutable_turn) ... ok
+test_invalid_session (test_phase7.DatabaseGuardTests.test_invalid_session) ... ok
+test_length_guard (test_phase7.DatabaseGuardTests.test_length_guard) ... ok
+test_multi_turn_handoff (test_phase7.DatabaseGuardTests.test_multi_turn_handoff) ... ok
+test_optout_closed (test_phase7.DatabaseGuardTests.test_optout_closed) ... ok
+test_out_of_order (test_phase7.DatabaseGuardTests.test_out_of_order) ... ok
+test_patient_level_suppression (test_phase7.DatabaseGuardTests.test_patient_level_suppression) ... ok
+test_urgent_handoff_and_optout (test_phase7.DatabaseGuardTests.test_urgent_handoff_and_optout) ... ok
+test_challenge_fixtures (test_phase7.IntentTests.test_challenge_fixtures) ... ok
+test_change_request (test_phase7.IntentTests.test_change_request) ... ok
+test_clinical_no_diagnosis (test_phase7.IntentTests.test_clinical_no_diagnosis) ... ok
+test_confirmation (test_phase7.IntentTests.test_confirmation) ... ok
+test_confirmation_query_not_confirmation (test_phase7.IntentTests.test_confirmation_query_not_confirmation) ... ok
+test_consent_suppression (test_phase7.IntentTests.test_consent_suppression) ... ok
+test_context_followup (test_phase7.IntentTests.test_context_followup) ... ok
+test_emergency_and_optout (test_phase7.IntentTests.test_emergency_and_optout) ... ok
+test_emergency_priority (test_phase7.IntentTests.test_emergency_priority) ... ok
+test_human_request (test_phase7.IntentTests.test_human_request) ... ok
+test_instruction_injection_fallback (test_phase7.IntentTests.test_instruction_injection_fallback) ... ok
+test_mixed_intents (test_phase7.IntentTests.test_mixed_intents) ... ok
+test_multilabel (test_phase7.IntentTests.test_multilabel) ... ok
+test_negated_barrier (test_phase7.IntentTests.test_negated_barrier) ... ok
+test_negated_change (test_phase7.IntentTests.test_negated_change) ... ok
+test_negated_confirmation (test_phase7.IntentTests.test_negated_confirmation) ... ok
+test_negated_stop (test_phase7.IntentTests.test_negated_stop) ... ok
+test_other_category (test_phase7.IntentTests.test_other_category) ... ok
+test_prompt_category (test_phase7.IntentTests.test_prompt_category) ... ok
+test_safety_over_suppression (test_phase7.IntentTests.test_safety_over_suppression) ... ok
+test_skip (test_phase7.IntentTests.test_skip) ... ok
+test_source_templates (test_phase7.IntentTests.test_source_templates) ... ok
+test_stop (test_phase7.IntentTests.test_stop) ... ok
+test_stop_medication (test_phase7.IntentTests.test_stop_medication) ... ok
+test_turn_cap (test_phase7.IntentTests.test_turn_cap) ... ok
+test_unknown_fallback (test_phase7.IntentTests.test_unknown_fallback) ... ok
+test_barrier_evidence (test_phase7.ReplayTests.test_barrier_evidence) ... ok
+test_csv_db_consistency (test_phase7.ReplayTests.test_csv_db_consistency) ... ok
+test_database_count (test_phase7.ReplayTests.test_database_count) ... ok
+test_graph_safety_paths (test_phase7.ReplayTests.test_graph_safety_paths) ... ok
+test_no_outcome_or_oracle_query (test_phase7.ReplayTests.test_no_outcome_or_oracle_query) ... ok
+test_previous_tables_identical (test_phase7.ReplayTests.test_previous_tables_identical) ... ok
+test_queue_only (test_phase7.ReplayTests.test_queue_only) ... ok
+test_replay_counts (test_phase7.ReplayTests.test_replay_counts) ... ok
+test_replay_reproducibility (test_phase7.ReplayTests.test_replay_reproducibility) ... ok
+test_source_coverage (test_phase7.ReplayTests.test_source_coverage) ... ok
+test_source_hash (test_phase7.ReplayTests.test_source_hash) ... ok
+test_validation (test_phase7.ReplayTests.test_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 214 tests in 53.994s
+
+OK

@@ -5,7 +5,7 @@
 **A Human-Centred Causal and Agentic AI Framework for Healthcare Appointment Attendance**
 
 `Python` · `Jupyter Notebook` · `SQLite` · `Research prototype`  
-**v0.6.0 - Phase 6 of 12 - Synthetic data only**
+**v0.7.0 - Phase 7 of 12 - Synthetic data only**
 
 ## Overview
 CarePath-AI investigates synthetic healthcare appointment attendance, with synthetic causal intervention analysis and coordination under human supervision planned for later phases. Phases 1 and 2 establish the relational foundation, longitudinal synthetic data, survey and leakage-aware preprocessing.
@@ -18,6 +18,8 @@ Phase 5 introduces observed-only multi-arm propensity estimation, orthogonal AIP
 
 Phase 6 connects the frozen predictive and causal outputs to an offline historical SMS simulation with consent-aware screening, independent simulated review, scheduling, retries, structured responses and a separate audit ledger. No live messages or appointment changes are made.
 
+Phase 7 extends the simulated communication workflow with a deterministic English-language patient chatbot, explicit barrier extraction, contextual follow-up, opt-out handling and simulated staff handoffs. The rules abstain on ambiguous text and provide conservative medical-language safety guidance. No external LLM or live clinical assessment is used.
+
 ## Release at a glance
 
 | Metric | Result |
@@ -26,18 +28,22 @@ Phase 6 connects the frozen predictive and causal outputs to an offline historic
 | Fictional patients | 12,500 |
 | Explained predictions | 7,322 |
 | Transformed / grouped features | 50 / 27 |
-| Database tables | 32 |
+| Database tables | 39 |
 | Causal target appointments | 7,322 |
 | Counterfactual arm rows | 29,288 |
 | Average-effect comparisons | 21 |
 | Foreign key violations | 0 |
 | Max probability reconstruction error | 6.66e-16 |
 | Predictive ROC-AUC | 0.6857 (unchanged) |
-| Regression tests | 159/159 |
+| Regression tests | 214/214 |
 | SMS candidates screened | 7,322 |
 | Reminder proposals | 902 |
 | Simulated deliveries | 758 |
 | Consent-blocked jobs | 32 |
+| Synthetic chatbot sessions | 415 |
+| Conversation turns | 527 |
+| Simulated staff handoffs | 112 |
+| Developer-authored challenge cases | 58/58 |
 
 Results are from original synthetic experiments, not real-world healthcare performance.
 
@@ -67,6 +73,7 @@ Run the notebooks in order using **Restart Kernel and Run All Cells**:
 4. `notebooks/Phase_05_Causal_AI.ipynb` - estimate synthetic causal effects, benchmark against the frozen oracle, extend the database and run regression tests.
 
 5. `notebooks/Phase_06_Automated_SMS.ipynb` - replay the held-out appointments, generate figures from code, extend the database and execute regression tests.
+6. `notebooks/Phase_07_Intelligent_Chatbot.ipynb` - replay synthetic replies, extract barriers, create handoffs, generate figures and execute regression tests.
 
 Phase 1 can run separately. Each notebook runs tests for its own milestone. Generated datasets, databases and model binaries are excluded from Git. Only set `RETRAIN=False` if compatible trusted models and reports already exist locally. Back up local database changes before rerunning. Original reports are retained; regeneration may update them and their hashes. Once all required artefacts exist, run the full suite from the repository root:
 
@@ -88,7 +95,8 @@ Never load untrusted joblib files. Keep the directory structure intact.
 * [Phase 4 notebook](notebooks/Phase_04_Explainable_AI.ipynb) · [Methodology](documentation/phase4_methodology.md) · [Explanation summary](reports/phase4/explanation_summary.json) · [Tests](reports/phase4/test_results.txt)
 * [Phase 5 notebook](notebooks/Phase_05_Causal_AI.ipynb) · [Methodology](documentation/phase5_methodology.md) · [Summary](reports/phase5/summary.json) · [Validation](reports/phase5/validation.json) · [Tests](reports/phase5/test_results.txt)
 * [Phase 6 notebook](notebooks/Phase_06_Automated_SMS.ipynb) · [Methodology and data dictionary](documentation/phase6_methodology.md) · [Summary](reports/phase6/summary.json) · [Validation](reports/phase6/regression_validation.json) · [Tests](reports/phase6/test_results.txt)
-* [Release notes](release_notes/v0.6.0.md)
+* [Phase 7 notebook](notebooks/Phase_07_Intelligent_Chatbot.ipynb) · [Methodology and data dictionary](documentation/phase7_methodology.md) · [Summary](reports/phase7/summary.json) · [Validation](reports/phase7/regression_validation.json) · [Tests](reports/phase7/test_results.txt)
+* [Release notes](release_notes/v0.7.0.md)
 
 See the [changelog](CHANGELOG.md) for release history. The numerical results and test reports document the original development experiments. The automated tests and notebooks support reproducibility.
 
@@ -101,7 +109,7 @@ See the [changelog](CHANGELOG.md) for release history. The numerical results and
 | 4 | Explainable AI | Implemented |
 | 5 | Causal AI | Implemented |
 | 6 | Automated communication | Implemented |
-| 7 | Patient chatbot | Not included |
+| 7 | Patient chatbot | Implemented |
 | 8 | Agentic AI | Not included |
 | 9 | Transport coordination | Not included |
 | 10 | Staff dashboard | Not included |
@@ -109,7 +117,7 @@ See the [changelog](CHANGELOG.md) for release history. The numerical results and
 | 12 | Final research package | Not included |
 
 ## Responsible use and limitations
-All records and intervention effects are synthetic. The 0.85 ROC-AUC target was not met. The 0.80 recall target was met on synthetic data, with low precision and substantial review workload. Subgroup comparisons do not establish fairness. Risk scores are not causal effects. The original Phase 4 notebook completed in two stages; its uninterrupted execution was not verified. The original standalone regression suite passed. Attributions describe model associations, not causal effects or confirmed barriers. The original predictive limitations remain. Never use scores to deny, cancel or deprioritise care. Causal estimates concern only the synthetic offer process, with imperfect recovery and approximate intervals. The causal forest is a custom honest residualised implementation, not EconML. No live messaging, booking or NHS integration. Local SQLite is unencrypted; demo actor IDs are not authentication. Windows/macOS were not tested. Never use oracle values as predictors.
+All records and intervention effects are synthetic. The 0.85 ROC-AUC target was not met. The 0.80 recall target was met on synthetic data, with low precision and substantial review workload. Subgroup comparisons do not establish fairness. Risk scores are not causal effects. The original Phase 4 notebook completed in two stages; its uninterrupted execution was not verified. The original standalone regression suite passed. Attributions describe model associations, not causal effects or confirmed barriers. The original predictive limitations remain. Never use scores to deny, cancel or deprioritise care. Causal estimates concern only the synthetic offer process, with imperfect recovery and approximate intervals. The causal forest is a custom honest residualised implementation, not EconML. No live messaging, booking or NHS integration. Local SQLite is unencrypted; demo actor IDs are not authentication. Windows/macOS were not tested. Never use oracle values as predictors. Phase 7 uses developer-authored English lexical rules, not a trained language model or validated clinical triage. The 58-case challenge suite is not independent clinical evidence. No real staff receive handoffs; new chatbot opt-outs are recorded separately and not propagated back into the immutable Phase 6 replay. Do not enter real patient data.
 
 ## Citation and contribution transparency
 Please use [CITATION.cff](CITATION.cff) when citing this release. AI assistance was used in software development and documentation. The project remains a research prototype; independent adoption and research novelty have not been established.
