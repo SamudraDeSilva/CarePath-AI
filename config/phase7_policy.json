@@ -1,0 +1,11 @@
+{
+  "mode": "offline_simulation",
+  "allow_external_calls": false,
+  "allow_real_patient_data": false,
+  "max_turns": 3,
+  "max_message_length": 500,
+  "follow_up_minutes": 5,
+  "seed": 20261126,
+  "classifier": "deterministic_rules_with_abstention",
+  "source_run_id": "SMS-060"
+}

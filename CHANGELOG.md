@@ -2,6 +2,14 @@
 
 Development milestones (not historical public release dates).
 
+## [0.7.0]
+
+- Added deterministic offline conversational intent classification, contextual follow-up, multi-label attendance barrier capture, conservative medical-language guidance and simulated staff handoffs.
+- Added seven SQLite tables, patient-level chatbot opt-out records, sequence and append-only guards. The Phase 6 snapshot remains unchanged.
+- Replayed 415 synthetic SMS replies into 527 turns, with 112 simulated handoffs and 16 recorded opt-outs.
+- Added 58 developer-authored functional challenge cases and 55 new automated regression tests, executable notebook plots, methodology and release notes.
+- No external LLM, live messaging, actual booking, transport or medical assessment.
+
 ## [0.6.0]
 
 - Added a configurable consent-aware historical SMS screening policy using frozen Phase 3 prediction and Phase 5 reminder CATE.

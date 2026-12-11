@@ -1,0 +1,70 @@
+{
+  "version": "0.7.0",
+  "notice": "Offline synthetic text replay only. No real patients, SMS, clinical assessment or appointment changes.",
+  "policy": {
+    "mode": "offline_simulation",
+    "allow_external_calls": false,
+    "allow_real_patient_data": false,
+    "max_turns": 3,
+    "max_message_length": 500,
+    "follow_up_minutes": 5,
+    "seed": 20261126,
+    "classifier": "deterministic_rules_with_abstention",
+    "source_run_id": "SMS-060"
+  },
+  "source_sha256": "c83ae3455bdec74bb2f3a6171a4019fd48851325fedab485bf716037fe24050c",
+  "database": {
+    "integrity_check": "ok",
+    "foreign_key_violations": [],
+    "schema_version": 1,
+    "table_count": 39
+  },
+  "sessions": 415,
+  "turns": 527,
+  "intents": {
+    "confirm": 287,
+    "barrier": 88,
+    "change_request": 64,
+    "help_request": 48,
+    "opt_out": 16,
+    "skip": 14,
+    "ambiguous": 10
+  },
+  "terminal_states": {
+    "confirmed": 287,
+    "staff_review": 112,
+    "opted_out": 16
+  },
+  "barriers": {
+    "transport": 29,
+    "work": 25,
+    "accessibility": 12,
+    "cost": 11,
+    "caring": 10,
+    "anxiety": 10,
+    "language": 8,
+    "digital": 6
+  },
+  "handoffs": 112,
+  "opt_outs": 16,
+  "events": 766,
+  "challenge_passed": 58,
+  "challenge_total": 58,
+  "validation": {
+    "db_integrity": true,
+    "foreign_keys": true,
+    "source_coverage": true,
+    "terminal_coverage": true,
+    "turn_limit": true,
+    "sequence": true,
+    "chronology": true,
+    "handoff_consistency": true,
+    "handoff_pending_only": true,
+    "optout_consistency": true,
+    "barrier_vocabulary": true,
+    "no_closed_followups": true,
+    "no_external_actions": true,
+    "event_coverage": true,
+    "phase6_unchanged": true
+  }
+}

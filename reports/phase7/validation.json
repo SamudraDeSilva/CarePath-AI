@@ -1,0 +1,17 @@
+{
+  "db_integrity": true,
+  "foreign_keys": true,
+  "source_coverage": true,
+  "terminal_coverage": true,
+  "turn_limit": true,
+  "sequence": true,
+  "chronology": true,
+  "handoff_consistency": true,
+  "handoff_pending_only": true,
+  "optout_consistency": true,
+  "barrier_vocabulary": true,
+  "no_closed_followups": true,
+  "no_external_actions": true,
+  "event_coverage": true,
+  "phase6_unchanged": true
+}
