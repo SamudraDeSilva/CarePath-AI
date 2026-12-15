@@ -1,0 +1,24 @@
+{
+  "returncode": 0,
+  "automated_tests": 265,
+  "engineering_validation": "PASS",
+  "replay_checks": {
+    "db_integrity": true,
+    "foreign_keys": true,
+    "coverage": true,
+    "unique_stage": true,
+    "deterministic_policy": true,
+    "five_agent_steps": true,
+    "known_actions": true,
+    "no_repeat_reminder": true,
+    "reviewable_only": true,
+    "independent_review": true,
+    "approved_consent_and_time": true,
+    "safety_pending": true,
+    "no_execution": true,
+    "event_count": true,
+    "event_chronology": true,
+    "source_attribution": true,
+    "phase7_unchanged": true
+  }
+}

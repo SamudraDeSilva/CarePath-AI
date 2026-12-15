@@ -2,6 +2,15 @@
 
 Development milestones (not historical public release dates).
 
+## [0.8.0]
+
+- Added five deterministic agents for risk, explanation, causal evidence, context/consent and intervention planning, with a separate role-checked review service.
+- Added 7,322 index-time shadow decisions and 415 terminal chatbot follow-up plans, with chronological consent checks, safety routing, and no duplicate follow-up reminders.
+- Added 1,015 reviewable recommendations, 789 simulated approvals, 146 simulated rejections and 80 pending ordinary reviews. No interventions executed.
+- Added five SQLite tables, immutable plan/trace/review/event records, source isolation, and reproducible notebook visualisations.
+- Added 51 new tests; all 265 cumulative tests and 17 replay checks passed. The five notebook code cells executed in one fresh kernel, generating six figures.
+- Added methodology, release notes and regression coverage while preserving the previous seven phases.
+
 ## [0.7.0]
 
 - Added deterministic offline conversational intent classification, contextual follow-up, multi-label attendance barrier capture, conservative medical-language guidance and simulated staff handoffs.

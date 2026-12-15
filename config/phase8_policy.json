@@ -1,0 +1,1 @@
+{"mode":"offline_shadow_replay","allow_external_calls":false,"allow_real_patient_data":false,"allow_execution":false,"risk_threshold":0.30,"minimum_effect_reduction":0.02,"minimum_propensity":0.025,"review_delay_minutes":15,"seed":808,"simulated_approval_probability":0.75,"simulated_rejection_probability":0.15}

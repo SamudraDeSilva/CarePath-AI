@@ -1,0 +1,77 @@
+{
+  "version": "0.8.0",
+  "notice": "Offline synthetic shadow planning only. No messages, bookings, appointment changes or live referrals.",
+  "policy": {
+    "mode": "offline_shadow_replay",
+    "allow_external_calls": false,
+    "allow_real_patient_data": false,
+    "allow_execution": false,
+    "risk_threshold": 0.3,
+    "minimum_effect_reduction": 0.02,
+    "minimum_propensity": 0.025,
+    "review_delay_minutes": 15,
+    "seed": 808,
+    "simulated_approval_probability": 0.75,
+    "simulated_rejection_probability": 0.15
+  },
+  "source_sha256": "eb22b315ed98ca37b94b7aebc8f4069705c19675f5b5c69ab4cb6c7326d9c8e6",
+  "database": {
+    "integrity_check": "ok",
+    "foreign_key_violations": [],
+    "schema_version": 1,
+    "table_count": 44
+  },
+  "plans": 7737,
+  "stages": {
+    "index_shadow": 7322,
+    "chat_followup": 415
+  },
+  "actions": {
+    "chat_followup": {
+      "multi_support_review": 33,
+      "no_action": 287,
+      "schedule_review": 38,
+      "sms_reminder_review": 0,
+      "staff_review": 33,
+      "suppressed": 16,
+      "transport_review": 8
+    },
+    "index_shadow": {
+      "multi_support_review": 0,
+      "no_action": 4899,
+      "schedule_review": 77,
+      "sms_reminder_review": 470,
+      "staff_review": 0,
+      "suppressed": 1520,
+      "transport_review": 356
+    }
+  },
+  "ordinary_reviewable": 1015,
+  "reviews": {
+    "approved_simulated": 789,
+    "rejected_simulated": 146
+  },
+  "ordinary_pending": 80,
+  "traces": 38685,
+  "events": 8672,
+  "executed_actions": 0,
+  "validation": {
+    "db_integrity": true,
+    "foreign_keys": true,
+    "coverage": true,
+    "unique_stage": true,
+    "deterministic_policy": true,
+    "five_agent_steps": true,
+    "known_actions": true,
+    "no_repeat_reminder": true,
+    "reviewable_only": true,
+    "independent_review": true,
+    "approved_consent_and_time": true,
+    "safety_pending": true,
+    "no_execution": true,
+    "event_count": true,
+    "event_chronology": true,
+    "source_attribution": true,
+    "phase7_unchanged": true
+  }
+}
